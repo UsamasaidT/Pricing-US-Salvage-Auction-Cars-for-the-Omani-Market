@@ -1,0 +1,17 @@
+# The dataset is private and must never be committed (see README.md)
+data/
+*.xlsx
+*.xls
+*.csv
+*.csv.gz
+# Files written by the notebook
+outputs/
+results/
+paper/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.venv/
+venv/
+.DS_Store
